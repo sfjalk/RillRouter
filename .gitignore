@@ -1,0 +1,6 @@
+work/
+__pycache__/
+decisions.csv
+rebuilt.csv
+.venv/
+.DS_Store
