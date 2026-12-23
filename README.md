@@ -1,5 +1,14 @@
 # RillRouter
 
+| Router | Track | Reproduce | Decisions and code |
+| --- | --- | --- | --- |
+| RillRouter-C | Performance–Cost, 13 models | [Cost routing](COST.md) | [v2 submission.zip](https://github.com/sfjalk/RillRouter/releases/download/v2/submission.zip) |
+| RillRouter-P | Performance, 20 models | [Performance routing](#reproduction) | [v1 submission.zip](https://github.com/sfjalk/RillRouter/releases/download/v1/submission.zip) |
+
+RillRouter-C estimates each model’s quality from similar prompts and adjusts the cost estimate for each query. See the [cost router](src/cost_router.py), [shared data adaptor](src/prepare.py) and [cost exporter](src/cost_export.py).
+
+## RillRouter-P
+
 RillRouter-P selects one model for each query using the performance of models on similar training prompts. It combines evidence from nearby clusters so that a query near a cluster boundary can draw on more than one group.
 
 [Download the evaluation package](https://github.com/sfjalk/RillRouter/releases/download/v1/submission.zip) · [Router](src/router.py) · [Data adaptor](src/prepare.py) · [Reproduction](#reproduction)
